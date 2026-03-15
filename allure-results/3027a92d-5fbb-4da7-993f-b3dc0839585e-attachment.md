@@ -1,0 +1,92 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e6]:
+  - generic [ref=e7]:
+    - heading "มหาวิทยาลัยเทคโนโลยีราชมงคลอีสานวิทยาเขตสุรินทร์" [level=4] [ref=e9] [cursor=pointer]
+    - generic [ref=e11]:
+      - link "นางสาวสุหรรษา ใจหนึ่ง" [ref=e12] [cursor=pointer]:
+        - /url: /edit_profile
+      - link "Logout" [ref=e13] [cursor=pointer]:
+        - /url: /
+  - banner [ref=e14]:
+    - navigation [ref=e15]:
+      - link:
+        - /url: /documents/mydoc
+      - generic [ref=e16]:
+        - list [ref=e17]:
+          - listitem [ref=e18]:
+            - link "สารบรรณ" [ref=e19] [cursor=pointer]:
+              - /url: /documents/mydoc
+          - listitem [ref=e20]:
+            - link "ระบบจัดเก็บ" [ref=e21] [cursor=pointer]:
+              - /url: /storages
+          - listitem [ref=e22]:
+            - link "แผนผังองค์กร" [ref=e23] [cursor=pointer]:
+              - /url: /organizations
+          - listitem [ref=e24]:
+            - link "รายงาน" [ref=e25] [cursor=pointer]:
+              - /url: /reports/usage_report
+          - listitem [ref=e26]:
+            - link "คู่มือการใช้งาน" [ref=e27] [cursor=pointer]:
+              - /url: /manuals
+        - list [ref=e28]:
+          - listitem [ref=e29]:
+            - link "แบบประเมิน" [ref=e30] [cursor=pointer]:
+              - /url: https://goo.gl/VCM8yu
+  - generic [ref=e32]:
+    - tablist [ref=e36]:
+      - listitem [ref=e37]:
+        - link "myDocเอกสารของฉัน" [ref=e38] [cursor=pointer]:
+          - /url: /documents/mydoc
+          - img "myDoc" [ref=e39]
+          - text: เอกสารของฉัน
+      - listitem [ref=e40]:
+        - link "Operatedเอกสารดำเนินการแล้ว" [ref=e41] [cursor=pointer]:
+          - /url: /documents/operated
+          - img "Operated" [ref=e42]
+          - text: เอกสารดำเนินการแล้ว
+      - listitem [ref=e43]:
+        - link "Draftร่างหนังสือ" [ref=e44] [cursor=pointer]:
+          - /url: /documents/draft
+          - img "Draft" [ref=e45]
+          - text: ร่างหนังสือ
+      - listitem [ref=e46]:
+        - link "Orderทะเบียนคุมคำสั่ง" [ref=e47] [cursor=pointer]:
+          - /url: /documents/order
+          - img "Order" [ref=e48]
+          - text: ทะเบียนคุมคำสั่ง
+      - listitem [ref=e49]:
+        - link "Searchค้นหาทะเบียนหนังสือ" [ref=e50] [cursor=pointer]:
+          - /url: /documents/search
+          - img "Search" [ref=e51]
+          - text: ค้นหาทะเบียนหนังสือ
+      - listitem [ref=e52]:
+        - link "Cancelเอกสารยกเลิก" [ref=e53] [cursor=pointer]:
+          - /url: /documents/cancel
+          - img "Cancel" [ref=e54]
+          - text: เอกสารยกเลิก
+    - main [ref=e56]:
+      - generic [ref=e59]:
+        - generic [ref=e60]:
+          - img "PROFILE_IMAGE" [ref=e62]
+          - generic [ref=e64] [cursor=pointer]: เปลี่ยนรูป
+        - generic [ref=e65]:
+          - strong [ref=e67]: "ชื่อ-นามสกุล:"
+          - generic [ref=e68]: นางสาวสุหรรษา ใจหนึ่ง
+        - generic [ref=e69]:
+          - strong [ref=e71]: "ตำแหน่ง:"
+          - generic [ref=e72]: เจ้าหน้าที่สารบรรณสาขาเทคโนโลยีคอมพิวเตอร์ ปฏิบัติราชการแทน เจ้าหน้าที่สารบรรณ คณะเกษตรศาสตร์และเทคโนโลยี ผู้ปฏิบัติงานบริหาร
+        - generic [ref=e73]:
+          - strong [ref=e75]: "สังกัด:"
+          - generic [ref=e76]: คณะเกษตรศาสตร์และเทคโนโลยี, งานบริหารงานทั่วไป
+        - generic [ref=e77]:
+          - strong [ref=e79]: "เบอร์โทรศัพท์:"
+          - generic [ref=e80]: "-"
+        - generic [ref=e81]:
+          - strong [ref=e83]: "อีเมล:"
+          - generic [ref=e84]: suhunsa.ja@rmuti.ac.rh
+        - generic [ref=e86]:
+          - button "เปลี่ยนรหัสผ่าน" [ref=e87] [cursor=pointer]
+          - button "ตั้งค่าการแจ้งเตือน" [ref=e88] [cursor=pointer]
+```

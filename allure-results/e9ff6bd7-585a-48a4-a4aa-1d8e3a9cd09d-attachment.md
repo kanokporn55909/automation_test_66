@@ -1,0 +1,538 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#content"
+  - generic [ref=e4]:
+    - generic [ref=e11]:
+      - link [ref=e16] [cursor=pointer]:
+        - /url: https://rmuti.ac.th/one/rmuti-one/
+      - navigation [ref=e21]:
+        - list [ref=e23]:
+          - listitem [ref=e24]:
+            - link "สนใจศึกษาต่อ" [ref=e25] [cursor=pointer]:
+              - /url: https://rmuti.ac.th/one/commer
+              - text: สนใจศึกษาต่อ
+              - generic [ref=e26]: 
+          - listitem [ref=e27]:
+            - link "นักศึกษา" [ref=e28] [cursor=pointer]:
+              - /url: https://rmuti.ac.th/one/student/
+              - text: นักศึกษา
+              - generic [ref=e29]: 
+          - listitem [ref=e30]:
+            - link "บุคลากร" [ref=e31] [cursor=pointer]:
+              - /url: https://rmuti.ac.th/one/personnel/
+              - text: บุคลากร
+              - generic [ref=e32]: 
+          - listitem [ref=e33]:
+            - link "นักวิจัย" [ref=e34] [cursor=pointer]:
+              - /url: https://rmuti.ac.th/one/research
+              - text: นักวิจัย
+              - generic [ref=e35]: 
+          - listitem [ref=e36]:
+            - link "ศิษย์เก่า" [ref=e37] [cursor=pointer]:
+              - /url: https://rmuti.ac.th/one/alumni
+              - text: ศิษย์เก่า
+              - generic [ref=e38]: 
+          - listitem [ref=e39]:
+            - link "บุคคลทั่วไป" [ref=e40] [cursor=pointer]:
+              - /url: https://rmuti.ac.th/one/general-public
+              - text: บุคคลทั่วไป
+              - generic [ref=e41]: 
+      - generic [ref=e46]:
+        - link "navsearch-button" [ref=e47] [cursor=pointer]:
+          - /url: "#ekit_modal-popup-82203b0"
+          - generic [ref=e48]: 
+        - text: 
+    - navigation [ref=e59]:
+      - list [ref=e61]:
+        - listitem [ref=e62]:
+          - link "เกี่ยวกับ RMUTI" [ref=e63] [cursor=pointer]:
+            - /url: "#"
+            - text: เกี่ยวกับ RMUTI
+            - generic [ref=e64]: 
+        - listitem [ref=e65]:
+          - link "ข่าวสารและกิจกรรม" [ref=e66] [cursor=pointer]:
+            - /url: "#"
+            - text: ข่าวสารและกิจกรรม
+            - generic [ref=e67]: 
+        - listitem [ref=e68]:
+          - link "ผลงานวิจัยและนวัตกรรม" [ref=e69] [cursor=pointer]:
+            - /url: https://rmuti.ac.th/one/research-innovation/
+            - text: ผลงานวิจัยและนวัตกรรม
+            - generic [ref=e70]: 
+        - listitem [ref=e71]:
+          - link "หน่วยงาน" [ref=e72] [cursor=pointer]:
+            - /url: https://rmuti.ac.th/one/campus
+            - text: หน่วยงาน
+            - generic [ref=e73]: 
+        - listitem [ref=e74]:
+          - link "e-Donation" [ref=e75] [cursor=pointer]:
+            - /url: https://rmuti.ac.th/one/e-donation
+        - listitem [ref=e76]:
+          - link "ติดต่อเรา" [ref=e77] [cursor=pointer]:
+            - /url: https://rmuti.ac.th/one/contact-3/
+            - text: ติดต่อเรา
+            - generic [ref=e78]: 
+    - generic [ref=e82]:           
+  - generic [ref=e84]:
+    - region "Slider" [ref=e91]:
+      - generic [ref=e95]:
+        - generic [ref=e190]:
+          - note [ref=e192]: พระพันปีหลวง - 11.7 x 3 m. - ฝังรูป ฝังฟอนต์ รีไซต์-01
+          - button [ref=e194] [cursor=pointer]:
+            - note [ref=e195]: S__25829484
+          - button [ref=e197] [cursor=pointer]:
+            - note [ref=e198]: กำหนดการรับสมัคร - 11.7 x 3 ม. - create outline-01
+          - note [ref=e201]: 616827459_1304651978355305_6743508359182958064_n
+          - button [ref=e203] [cursor=pointer]:
+            - note [ref=e204]: bannerrr
+          - button [ref=e206] [cursor=pointer]:
+            - note [ref=e207]: te2-68_1200p
+          - button [ref=e209] [cursor=pointer]:
+            - note [ref=e210]: แบนเนอร์เว็บ - ขั้นตอนการเปลี่ยนรหัสผ่านอ
+          - note [ref=e213]: ITA 2568-02
+          - note [ref=e216]: SDGs THE impact ranking ปี 2024-02
+          - button [ref=e218] [cursor=pointer]:
+            - note [ref=e219]: banner-office365-01
+          - note [ref=e222]: 00DE9C16-26A0-40C3-818B-F8518427A0AB
+          - button [ref=e224] [cursor=pointer]:
+            - note [ref=e225]: ห้าม copy
+          - button [ref=e227] [cursor=pointer]:
+            - note [ref=e228]: green u - 1200 x 350 m-01
+          - note [ref=e231]: "7877"
+          - button [ref=e233] [cursor=pointer]:
+            - note [ref=e234]: ยื่นแบบแสดงรายการภาษีเงินได้บุคคลธรรมดา (1)
+        - button "previous arrow" [ref=e236] [cursor=pointer]:
+          - img "previous arrow" [ref=e237]
+        - button "next arrow" [ref=e238] [cursor=pointer]:
+          - img "next arrow" [ref=e239]
+        - group "Choose slide to display." [ref=e240]:
+          - button "พระพันปีหลวง - 11.7 x 3 m. - ฝังรูป ฝังฟอนต์ รีไซต์-01" [ref=e242]
+          - button "S__25829484" [ref=e244] [cursor=pointer]
+          - button "กำหนดการรับสมัคร - 11.7 x 3 ม. - create outline-01" [ref=e246] [cursor=pointer]
+          - button "616827459_1304651978355305_6743508359182958064_n" [ref=e248] [cursor=pointer]
+          - button "bannerrr" [ref=e250] [cursor=pointer]
+          - button "te2-68_1200p" [ref=e252] [cursor=pointer]
+          - button "แบนเนอร์เว็บ - ขั้นตอนการเปลี่ยนรหัสผ่านอ" [ref=e254] [cursor=pointer]
+          - button "ITA 2568-02" [ref=e256] [cursor=pointer]
+          - button "SDGs THE impact ranking ปี 2024-02" [ref=e258] [cursor=pointer]
+          - button "banner-office365-01" [ref=e260] [cursor=pointer]
+          - button "00DE9C16-26A0-40C3-818B-F8518427A0AB" [ref=e262] [cursor=pointer]
+          - button "ห้าม copy" [ref=e264] [cursor=pointer]
+          - button "green u - 1200 x 350 m-01" [ref=e266] [cursor=pointer]
+          - button "7877" [ref=e268] [cursor=pointer]
+          - button "ยื่นแบบแสดงรายการภาษีเงินได้บุคคลธรรมดา (1)" [ref=e270] [cursor=pointer]
+    - link [ref=e277] [cursor=pointer]:
+      - /url: http://203.158.192.107:8081/search/
+    - generic [ref=e279]:
+      - link "สมัครเรียน ข้อมูลสำหรับผู้ที่สนใจศึกษาต่อ สมัครเรียนออนไลน์" [ref=e285] [cursor=pointer]:
+        - /url: https://rmuti.ac.th/one/commer/#am001
+        - generic [ref=e289]:
+          - heading "สมัครเรียน" [level=3] [ref=e290]
+          - paragraph [ref=e291]: ข้อมูลสำหรับผู้ที่สนใจศึกษาต่อ สมัครเรียนออนไลน์
+      - link "หลักสูตร ประกาศนียบัตรวิชาชีพ ประกาศนียบัตรวิชาชีพชั้นสูง ปริญญาตรี ปริญญาโท และปริญญาเอก" [ref=e297] [cursor=pointer]:
+        - /url: https://rmuti.ac.th/one/commer/#p001
+        - generic [ref=e301]:
+          - heading "หลักสูตร" [level=6] [ref=e302]
+          - paragraph [ref=e303]: ประกาศนียบัตรวิชาชีพ ประกาศนียบัตรวิชาชีพชั้นสูง ปริญญาตรี ปริญญาโท และปริญญาเอก
+      - link "อัตราค่าใช้จ่าย อัตราค่าใช้จ่ายประมาณการแรกเข้า มหาวิทยาลัยเทคโนโลยีราชมงคลอีสาน" [ref=e309] [cursor=pointer]:
+        - /url: https://openhouse-rmuti.gaoapr.com/?ref=VXNlci9leHBlbnNlcw==
+        - generic [ref=e313]:
+          - heading "อัตราค่าใช้จ่าย" [level=3] [ref=e314]
+          - paragraph [ref=e315]: อัตราค่าใช้จ่ายประมาณการแรกเข้า มหาวิทยาลัยเทคโนโลยีราชมงคลอีสาน
+    - generic [ref=e319]:
+      - heading "ข่าวสารและประชาสัมพันธ์" [level=2] [ref=e322]
+      - generic [ref=e326]:
+        - heading "ข่าวเด่น" [level=3] [ref=e329]
+        - generic [ref=e333]:
+          - generic [ref=e335]:
+            - link "มทร.อีสาน จัด “RMUTI CWIE & JOB FAIR 2026” เวทีโชว์ผลงานสหกิจศึกษา เชื่อมสถานประกอบการ สร้างโอกาสสู่โลกการทำงาน" [ref=e337] [cursor=pointer]:
+              - /url: https://rmuti.ac.th/one/prnews130369-1/
+              - img "มทร.อีสาน จัด “RMUTI CWIE & JOB FAIR 2026” เวทีโชว์ผลงานสหกิจศึกษา เชื่อมสถานประกอบการ สร้างโอกาสสู่โลกการทำงาน" [ref=e338]
+            - generic [ref=e339]:
+              - heading "มทร.อีสาน จัด “RMUTI CWIE & JOB FAIR 2026” เวทีโชว์ผลงานสหกิจศึกษา เชื่อมสถานประกอบการ สร้างโอกาสสู่โลกการทำงาน" [level=2] [ref=e340]:
+                - link "มทร.อีสาน จัด “RMUTI CWIE & JOB FAIR 2026” เวทีโชว์ผลงานสหกิจศึกษา เชื่อมสถานประกอบการ สร้างโอกาสสู่โลกการทำงาน" [ref=e341] [cursor=pointer]:
+                  - /url: https://rmuti.ac.th/one/prnews130369-1/
+              - paragraph [ref=e342]: วันที่ 12 มีนาคม 2569 มหาวิทยาลัยเทคโนโลยีราชมงคลอีสาน […]
+          - generic [ref=e344]:
+            - link "มทร.อีสาน ร่วมกับองค์การบริหารส่วนจังหวัดนครราชสีมา ขับเคลื่อนโครงการอนุรักษ์พันธุกรรมพืช สู่ฐานข้อมูลพืชท้องถิ่น 32 อำเภอ เตรียมความพร้อมงานพืชสวนโลก 2572" [ref=e346] [cursor=pointer]:
+              - /url: https://rmuti.ac.th/one/prnews120369-1/
+              - img "มทร.อีสาน ร่วมกับองค์การบริหารส่วนจังหวัดนครราชสีมา ขับเคลื่อนโครงการอนุรักษ์พันธุกรรมพืช สู่ฐานข้อมูลพืชท้องถิ่น 32 อำเภอ เตรียมความพร้อมงานพืชสวนโลก 2572" [ref=e347]
+            - generic [ref=e348]:
+              - heading "มทร.อีสาน ร่วมกับองค์การบริหารส่วนจังหวัดนครราชสีมา ขับเคลื่อนโครงการอนุรักษ์พันธุกรรมพืช สู่ฐานข้อมูลพืชท้องถิ่น 32 อำเภอ…" [level=2] [ref=e349]:
+                - link "มทร.อีสาน ร่วมกับองค์การบริหารส่วนจังหวัดนครราชสีมา ขับเคลื่อนโครงการอนุรักษ์พันธุกรรมพืช สู่ฐานข้อมูลพืชท้องถิ่น 32 อำเภอ…" [ref=e350] [cursor=pointer]:
+                  - /url: https://rmuti.ac.th/one/prnews120369-1/
+              - paragraph [ref=e351]: วันที่ 11 มีนาคม 2569 มหาวิทยาลัยเทคโนโลยีราชมงคลอีสาน […]
+          - generic [ref=e353]:
+            - link "อธิการบดี มทร.อีสาน เป็นประธานในพิธีมอบใบประกาศนียบัตร พร้อมกล่าวชื่นชมนักศึกษาผู้สร้างชื่อเสียงให้แก่มหาวิทยาลัย ในการแข่งขัน TRRN Railway Challenge 2026" [ref=e355] [cursor=pointer]:
+              - /url: https://rmuti.ac.th/one/prnews110369-2/
+              - img "อธิการบดี มทร.อีสาน เป็นประธานในพิธีมอบใบประกาศนียบัตร พร้อมกล่าวชื่นชมนักศึกษาผู้สร้างชื่อเสียงให้แก่มหาวิทยาลัย ในการแข่งขัน TRRN Railway Challenge 2026" [ref=e356]
+            - generic [ref=e357]:
+              - heading "อธิการบดี มทร.อีสาน เป็นประธานในพิธีมอบใบประกาศนียบัตร พร้อมกล่าวชื่นชมนักศึกษาผู้สร้างชื่อเสียงให้แก่มหาวิทยาลัย ในการแข่…" [level=2] [ref=e358]:
+                - link "อธิการบดี มทร.อีสาน เป็นประธานในพิธีมอบใบประกาศนียบัตร พร้อมกล่าวชื่นชมนักศึกษาผู้สร้างชื่อเสียงให้แก่มหาวิทยาลัย ในการแข่…" [ref=e359] [cursor=pointer]:
+                  - /url: https://rmuti.ac.th/one/prnews110369-2/
+              - paragraph [ref=e360]: "[…]"
+          - generic [ref=e362]:
+            - link "มทร.อีสาน ผนึกกำลัง อพ.สธ. เข้าพบผู้ว่าฯ โคราช ขับเคลื่อนฐานทรัพยากรท้องถิ่น 334 แห่ง ชูอัตลักษณ์พืชพื้นถิ่น เตรียมความพร้อมสู่ “พืชสวนโลก 2572”" [ref=e364] [cursor=pointer]:
+              - /url: https://rmuti.ac.th/one/prnews110369-1/
+              - img "มทร.อีสาน ผนึกกำลัง อพ.สธ. เข้าพบผู้ว่าฯ โคราช ขับเคลื่อนฐานทรัพยากรท้องถิ่น 334 แห่ง ชูอัตลักษณ์พืชพื้นถิ่น เตรียมความพร้อมสู่ “พืชสวนโลก 2572”" [ref=e365]
+            - generic [ref=e366]:
+              - heading "มทร.อีสาน ผนึกกำลัง อพ.สธ. เข้าพบผู้ว่าฯ โคราช ขับเคลื่อนฐานทรัพยากรท้องถิ่น 334 แห่ง ชูอัตลักษณ์พืชพื้นถิ่น เตรียมความพร้…" [level=2] [ref=e367]:
+                - link "มทร.อีสาน ผนึกกำลัง อพ.สธ. เข้าพบผู้ว่าฯ โคราช ขับเคลื่อนฐานทรัพยากรท้องถิ่น 334 แห่ง ชูอัตลักษณ์พืชพื้นถิ่น เตรียมความพร้…" [ref=e368] [cursor=pointer]:
+                  - /url: https://rmuti.ac.th/one/prnews110369-1/
+              - paragraph [ref=e369]: วันที่ 9 มีนาคม พ.ศ. 2569 มหาวิทยาลัยเทคโนโลย […]
+          - generic [ref=e371]:
+            - link "สถาบันยานยนต์ไฟฟ้า มทร.อีสาน – NIA – มช. ปิดโครงการ Up Skill ช่างซ่อมรถยนต์ไฟฟ้า รุ่นที่ 3เดินหน้ายกระดับผู้ประกอบการสู่ทักษะ EV มืออาชีพ เสริมแกร่งขับเคลื่อนกำลังคนอุตสาหกรรมอนาคต" [ref=e373] [cursor=pointer]:
+              - /url: https://rmuti.ac.th/one/prnews100369-1/
+              - img "สถาบันยานยนต์ไฟฟ้า มทร.อีสาน – NIA – มช. ปิดโครงการ Up Skill ช่างซ่อมรถยนต์ไฟฟ้า รุ่นที่ 3เดินหน้ายกระดับผู้ประกอบการสู่ทักษะ EV มืออาชีพ เสริมแกร่งขับเคลื่อนกำลังคนอุตสาหกรรมอนาคต" [ref=e374]
+            - generic [ref=e375]:
+              - heading "สถาบันยานยนต์ไฟฟ้า มทร.อีสาน – NIA – มช. ปิดโครงการ Up Skill ช่างซ่อมรถยนต์ไฟฟ้า รุ่นที่ 3เดินหน้ายกระดับผู้ประกอบการสู่ทั…" [level=2] [ref=e376]:
+                - link "สถาบันยานยนต์ไฟฟ้า มทร.อีสาน – NIA – มช. ปิดโครงการ Up Skill ช่างซ่อมรถยนต์ไฟฟ้า รุ่นที่ 3เดินหน้ายกระดับผู้ประกอบการสู่ทั…" [ref=e377] [cursor=pointer]:
+                  - /url: https://rmuti.ac.th/one/prnews100369-1/
+              - paragraph [ref=e378]: วันที่ 6 มีนาคม 2569 สถาบันยานยนต์ไฟฟ้า มหาวิทยาลัยเทคโ […]
+          - generic [ref=e380]:
+            - link "สถาบันยานยนต์ไฟฟ้า มทร.อีสาน จับมือ มหาวิทยาลัยเชียงใหม่ และ NIA จัดอบรม Up Skill หลักสูตรซ่อมบำรุงรถยนต์ไฟฟ้า รุ่นที่ 3 ยกระดับผู้ประกอบการไทยสู่มาตรฐานวิชาชีพ รองรับการเปลี่ยนผ่านสู่อุตสาหกรรม EV" [ref=e382] [cursor=pointer]:
+              - /url: https://rmuti.ac.th/one/prnews040369-1/
+              - img "สถาบันยานยนต์ไฟฟ้า มทร.อีสาน จับมือ มหาวิทยาลัยเชียงใหม่ และ NIA จัดอบรม Up Skill หลักสูตรซ่อมบำรุงรถยนต์ไฟฟ้า รุ่นที่ 3 ยกระดับผู้ประกอบการไทยสู่มาตรฐานวิชาชีพ รองรับการเปลี่ยนผ่านสู่อุตสาหกรรม EV" [ref=e383]
+            - generic [ref=e384]:
+              - heading "สถาบันยานยนต์ไฟฟ้า มทร.อีสาน จับมือ มหาวิทยาลัยเชียงใหม่ และ NIA จัดอบรม Up Skill หลักสูตรซ่อมบำรุงรถยนต์ไฟฟ้า รุ่นที่ 3 …" [level=2] [ref=e385]:
+                - link "สถาบันยานยนต์ไฟฟ้า มทร.อีสาน จับมือ มหาวิทยาลัยเชียงใหม่ และ NIA จัดอบรม Up Skill หลักสูตรซ่อมบำรุงรถยนต์ไฟฟ้า รุ่นที่ 3 …" [ref=e386] [cursor=pointer]:
+                  - /url: https://rmuti.ac.th/one/prnews040369-1/
+              - paragraph [ref=e387]: วันที่ 2 มีนาคม 2569 สถาบันยานยนต์ไฟฟ้า มหาวิทยาลัยเทคโ […]
+        - heading "ดูข่าวเด่นทั้งหมด" [level=3] [ref=e390]:
+          - link "ดูข่าวเด่นทั้งหมด" [ref=e391] [cursor=pointer]:
+            - /url: https://rmuti.ac.th/one/category/hot-news/
+    - generic [ref=e402]:
+      - tablist [ref=e403]:
+        - tab "ประชาสัมพันธ์" [expanded] [selected] [ref=e404] [cursor=pointer]
+        - tab "ผู้สนใจเข้าศึกษาต่อ" [ref=e405] [cursor=pointer]
+        - tab "นักศึกษาปัจจุบัน" [ref=e406] [cursor=pointer]
+        - tab "จัดซื้อจัดจ้าง/ราคากลาง" [ref=e407] [cursor=pointer]
+        - tab "บริการศิษย์เก่า" [ref=e408] [cursor=pointer]
+        - tab "ร่วมงานกับเรา" [ref=e409] [cursor=pointer]
+        - tab "หน่วยงานภายนอก" [ref=e410] [cursor=pointer]
+      - tablist [ref=e411]:
+        - tabpanel "ประชาสัมพันธ์" [ref=e412]:
+          - iframe [ref=e413]: "<span data-mce-type=\"bookmark\" style=\"display: inline-block; width: 0px; overflow: hidden; line-height: 0;\" class=\"mce_SELRES_start\"> </span>":
+            - generic [active] [ref=f1e1]:
+              - text: »
+              - link "ประกาศมหาวิทยาลัยเทคโนโลยีราชมงคลอีสาน เรื่อง ประมูลให้เช่าสถานที่เพื่อเปิดร้านถ่ายเอกสาร บริเวณชั้น 1 อาคารคณะบริหารธุรกิจ มหาวิทยาลัยเทคโนโลยีราชมงคลอีสาน นครราชสีมา" [ref=f1e3] [cursor=pointer]:
+                - /url: ../../../news/view/index.php?ni=014346&nci=1
+              - text: »
+              - link "ประกาศมหาวิทยาลัยเทคโนโลยีราชมงคลอีสาน เรื่อง ประมูลให้เช่าสถานที่เพื่อประกอบการจำหน่ายอาหารและเครื่องดื่ม บริเวณโรงอาหารศูนย์การศึกษาหนองระเวียง มหาวิทยาลัยเทคโนโลยีราชมงคลอีสาน นครราชสีมา" [ref=f1e5] [cursor=pointer]:
+                - /url: ../../../news/view/index.php?ni=014345&nci=1
+              - text: »
+              - link "ประกาศมหาวิทยาลัยเทคโนโลยีราชมงคลอีสาน เรื่อง การประมูลราคาเช่าที่ดิน เพื่อกรีดยางพารา ณ ศูนย์การศึกษาหนองระเวียง มทร.อีสาน นครราชสีมา" [ref=f1e7] [cursor=pointer]:
+                - /url: ../../../news/view/index.php?ni=014327&nci=1
+              - text: »
+              - link "ขอความร่วมมือ บุคลากรมหาวิทยาลัยเทคโนโลยีราชมงคลอีสาน ยื่นแบบแสดงรายการภาษีเงินได้บุคคลธรรมดา (ภ.ง.ด.91) ประจำปีภาษี 2568" [ref=f1e9] [cursor=pointer]:
+                - /url: ../../../news/view/index.php?ni=014322&nci=1
+              - text: »
+              - link "ประกาศมหาวิทยาลัยเทคโนโลยีราชมงคลอีสาน เรื่อง รับโอนข้าราชการพลเรือนในสถาบันอุดมศึกษา ตำแหน่งอาจารย์ สังกัดคณะบริหารธุรกิจ จำนวน ๑ อัตรา" [ref=f1e11] [cursor=pointer]:
+                - /url: ../../../news/view/index.php?ni=014299&nci=1
+              - text: »
+              - link "ประกาศมหาวิทยาลัยเทคโนโลยีราชมงคลอีสาน เรื่อง ปฏิทินการศึกษา ประจำปีการศึกษา 2569" [ref=f1e13] [cursor=pointer]:
+                - /url: ../../../news/view/index.php?ni=014270&nci=1
+              - text: »
+              - link "ประกาศคณะกรรมการพิจารณาบ้านพัก เรื่อง รายชื่อผู้มีสิทธิ์เข้าพักอาศัย อาคารหอพักคุรุคามวาสี ของมหาวิทยาลัยเทคโนโลยีราชมงคลอีสาน นครราชสีมา" [ref=f1e15] [cursor=pointer]:
+                - /url: ../../../news/view/index.php?ni=014008&nci=1
+              - text: »
+              - link "ประกาศคณะกรรมการพิจารณาบ้านพัก เรื่อง รายชื่อผู้มีสิทธิ์เข้าพักอาศัย อาคารแฟลต 40 หน่วย (ใหม่), อาคารแฟลต 40 หน่วย (เก่า), อาคารแฟลต 10 หน่วย, อาคารบ้านพัก, อาคารหอพักภาติกวัฒน์, และอาคารหอพักพัฒนาศรม ของมหาวิทยาลัยเทคโนโลยีราชมงคลอีสาน นครราชสีมา" [ref=f1e17] [cursor=pointer]:
+                - /url: ../../../news/view/index.php?ni=014007&nci=1
+              - text: »
+              - link "ประกาศคณะกรรมการพิจารณาบ้านพัก เรื่อง บ้านพักห้องพัก (ว่าง) ของมหาวิทยาลัยเทคโนโลยีราชมงคลอีสาน นครราชสีมา" [ref=f1e19] [cursor=pointer]:
+                - /url: ../../../news/view/index.php?ni=013962&nci=1
+              - text: »
+              - link "คำร้องขอเข้าพักอาศัยในบ้านพักของมหาวิทยาลัย" [ref=f1e21] [cursor=pointer]:
+                - /url: ../../../news/view/index.php?ni=013955&nci=1
+              - link "» อ่านข่าวทั้งหมด..." [ref=f1e22] [cursor=pointer]:
+                - /url: ../../../news/view/all2.php?nci=1
+    - generic [ref=e418]:
+      - heading "RMUTI Rankings" [level=2] [ref=e421]
+      - generic [ref=e423]:
+        - generic [ref=e428]:
+          - link "Webometrics Ranking 2024" [ref=e430] [cursor=pointer]:
+            - /url: https://rmuti.ac.th/one/prnew080267-1/
+            - img [ref=e431]
+          - generic [ref=e437]:
+            - heading "Webometrics Ranking 2024" [level=3] [ref=e438]:
+              - link "Webometrics Ranking 2024" [ref=e439] [cursor=pointer]:
+                - /url: https://rmuti.ac.th/one/prnew080267-1/
+            - paragraph [ref=e440]: มทร.อีสาน คว้าอันดับ 1 มหาวิทยาลัยเทคโนโลยีราชมงคล จากการจัดอันดับของ Webometrics Ranking of World Universities อันดับที่ 6 ของมหาวิทยาลัยกลุ่ม 2 กลุ่มพัฒนาเทคโนโลยีและส่งเสริมการสร้างนวัตกรรม อันดับที่ 23 ของประเทศไทย และอยู่อันดับที่ 2492 ของโลก
+        - generic [ref=e445]:
+          - link "Scimago Institutions Ranking" [ref=e447] [cursor=pointer]:
+            - /url: https://rmuti.ac.th/one/scimago-institutions-ranking/
+            - img [ref=e448]
+          - generic [ref=e454]:
+            - heading "Scimago Institutions Ranking" [level=3] [ref=e455]:
+              - link "Scimago Institutions Ranking" [ref=e456] [cursor=pointer]:
+                - /url: https://rmuti.ac.th/one/scimago-institutions-ranking/
+            - paragraph [ref=e457]: มทร.อีสาน อยู่ในอันดับที่ 1 ในกลุ่มมหาวิทยาลัยเทคโนโลยีราชมงคล
+      - generic [ref=e459]:
+        - generic [ref=e464]:
+          - link "Ui GreenMetric World University Rankings 2023" [ref=e466] [cursor=pointer]:
+            - /url: https://rmuti.ac.th/one/prnews071266-1/
+            - img [ref=e467]
+          - generic [ref=e473]:
+            - heading "Ui GreenMetric World University Rankings 2023" [level=3] [ref=e474]:
+              - link "Ui GreenMetric World University Rankings 2023" [ref=e475] [cursor=pointer]:
+                - /url: https://rmuti.ac.th/one/prnews071266-1/
+            - paragraph [ref=e476]: มทร.อีสาน สามารถคว้าอันดับที่ 2 จากกลุ่ม มทร. ได้ที่ 19 จาก 55 มหาวิทยาลัยทั่วประเทศ และ 286 จาก 1,183 มหาวิทยาลัยทั่วโลก
+        - generic [ref=e478]:
+          - generic [ref=e481]:
+            - link "U Multirank" [ref=e483] [cursor=pointer]:
+              - /url: https://webometrics.rmuti.ac.th/
+              - img [ref=e484]
+            - generic [ref=e488]:
+              - heading "U Multirank" [level=3] [ref=e489]:
+                - link "U Multirank" [ref=e490] [cursor=pointer]:
+                  - /url: https://webometrics.rmuti.ac.th/
+              - paragraph [ref=e491]: มทร.อีสาน มีความแข็งแกร่งที่สุดในด้านการสอนและการเรียนรู้ โปรไฟล์โดยรวมแสดงประสิทธิภาพสูงสุดในตัวชี้วัดต่างๆ โดยได้คะแนนโดยรวม 2 'A' (ดีมาก)
+          - generic [ref=e493]:
+            - text: สำหรับภาพรวมที่ครอบคลุมของผลงานของมหาวิทยาลัยแห่งนี้
+            - text: Digital education investment และ Regional joint publications คะแนนรวมระดับ ‘A’ (ดีมาก)
+      - link "รายละเอียดทั้งหมด" [ref=e497] [cursor=pointer]:
+        - /url: https://webometrics.rmuti.ac.th/
+        - generic [ref=e499]: รายละเอียดทั้งหมด
+    - generic [ref=e508]:
+      - generic [ref=e514]:
+        - heading "คณะและหลักสูตร" [level=2] [ref=e517]
+        - heading "มหาวิทยาลัยเทคโนโลยีราชมงคลอีสาน" [level=3] [ref=e520]
+        - heading "สร้างคนสู่งาน เชี่ยวชาญเทคโนโลยี" [level=5] [ref=e523]
+      - generic [ref=e525]:
+        - generic [ref=e534]:
+          - generic [ref=e535]: วิทยาเขต
+          - generic [ref=e538]: "0"
+        - generic [ref=e544]:
+          - generic [ref=e545]: คณะ
+          - generic [ref=e548]: "0"
+        - generic [ref=e554]:
+          - generic [ref=e555]: หลักสูตร
+          - generic [ref=e558]: "200"
+        - generic [ref=e564]:
+          - generic [ref=e565]: สาขาวิชา
+          - generic [ref=e568]: "200"
+      - link "รายละเอียดทั้งหมด" [ref=e579] [cursor=pointer]:
+        - /url: https://rmuti.ac.th/one/commer/#p001
+        - generic [ref=e581]: รายละเอียดทั้งหมด
+    - generic [ref=e586]:
+      - generic [ref=e590]:
+        - heading "ผลงานวิจัยดีเด่นและนวัตกรรม" [level=2] [ref=e593]
+        - heading "มหาวิทยาลัยเทคโนโลยีราชมงคลอีสาน" [level=3] [ref=e596]
+      - generic [ref=e602]:
+        - heading "กว่า" [level=3] [ref=e605]
+        - generic [ref=e608]:
+          - generic [ref=e609]: ผลงาน
+          - generic [ref=e612]: "150"
+      - link "รายละเอียดทั้งหมด" [ref=e623] [cursor=pointer]:
+        - /url: https://rmuti.ac.th/one/research-innovation
+        - generic [ref=e625]: รายละเอียดทั้งหมด
+    - generic [ref=e631]:
+      - heading "Contact us" [level=2] [ref=e634]
+      - generic [ref=e636]:
+        - generic [ref=e638]:
+          - generic [ref=e641]:
+            - generic [ref=e644]: 
+            - generic [ref=e645]:
+              - heading "Email Us" [level=3] [ref=e646]
+              - paragraph [ref=e647]: "E-mail : info@rmuti.ac.th"
+          - paragraph [ref=e650]: "ที่อยู่หนังสือราชการทางอิเล็กทรอนิกส์ : saraban@rmuti.ac.th"
+        - generic [ref=e652]:
+          - generic [ref=e655]:
+            - generic [ref=e658]: 
+            - generic [ref=e659]:
+              - heading "Address" [level=3] [ref=e660]
+              - paragraph [ref=e661]: มหาวิทยาลัยเทคโนโลยีราชมงคลอีสาน
+          - paragraph [ref=e664]: 744 ถ.สุรนารายณ์ ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000
+        - generic [ref=e666]:
+          - generic [ref=e669]:
+            - generic [ref=e672]: 
+            - generic [ref=e673]:
+              - heading "Call Us" [level=3] [ref=e674]
+              - paragraph [ref=e675]: "โทรศัพท์ : 044-233000"
+          - paragraph [ref=e678]: "โทรสาร : 044-233052"
+  - generic [ref=e679]:
+    - generic [ref=e680]: 
+    - text: "Post Views: 240,235"
+  - list [ref=e681]:
+    - listitem [ref=e682]:
+      - link "Facebook Facebook" [ref=e683] [cursor=pointer]:
+        - /url: https://www.facebook.com/share.php?u=https%3A%2F%2Frmuti.ac.th%2Fone%2Frmuti-one%2F
+        - img "Facebook"
+        - generic: Facebook
+    - listitem [ref=e684]:
+      - link "X Twitter" [ref=e685] [cursor=pointer]:
+        - /url: https://twitter.com/share?url=https%3A%2F%2Frmuti.ac.th%2Fone%2Frmuti-one%2F&text=RMUTI+ONE+%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%A5%E0%B8%B1%E0%B8%A2%E0%B9%80%E0%B8%97%E0%B8%84%E0%B9%82%E0%B8%99%E0%B9%82%E0%B8%A5%E0%B8%A2%E0%B8%B5%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A1%E0%B8%87%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%B5%E0%B8%AA%E0%B8%B2%E0%B8%99
+        - img "X"
+        - generic: Twitter
+    - listitem [ref=e686]:
+      - link "LINE Line" [ref=e687] [cursor=pointer]:
+        - /url: https://lineit.line.me/share/ui?url=https%3A%2F%2Frmuti.ac.th%2Fone%2Frmuti-one%2F
+        - img "LINE"
+        - generic: Line
+  - generic [ref=e689]:
+    - generic [ref=e692]:
+      - generic [ref=e694]:
+        - generic [ref=e696]:
+          - link "icon-01":
+            - /url: https://uca.rmuti.ac.th/Spa/
+            - img "icon-01"
+        - heading "สภามหาวิทยาลัย" [level=6] [ref=e699]:
+          - link "สภามหาวิทยาลัย" [ref=e700] [cursor=pointer]:
+            - /url: https://uca.rmuti.ac.th/Spa/
+      - generic [ref=e702]:
+        - generic [ref=e704]:
+          - link "icon-02":
+            - /url: https://rmuti.ac.th/one/policy-rmuti-2/
+            - img "icon-02"
+        - heading "แผนยุทธศาสตร์ และแผนปฏิบัติการ" [level=6] [ref=e707]:
+          - link "แผนยุทธศาสตร์ และแผนปฏิบัติการ" [ref=e708] [cursor=pointer]:
+            - /url: https://rmuti.ac.th/one/policy-rmuti-2/
+      - generic [ref=e710]:
+        - generic [ref=e712]:
+          - link "icon-03":
+            - /url: https://mail.google.com/mail/u/0/#inbox
+            - img "icon-03"
+        - heading "RMUTI E-MAIL" [level=6] [ref=e715]:
+          - link "RMUTI E-MAIL" [ref=e716] [cursor=pointer]:
+            - /url: https://mail.google.com/mail/u/0/#inbox
+      - generic [ref=e718]:
+        - generic [ref=e720]:
+          - link "icon-04":
+            - /url: https://rmuti.ac.th/one/category/ita/
+            - img "icon-04"
+        - heading "RMUTI ITA คุณธรรมและความโปร่งใส" [level=6] [ref=e723]:
+          - link "RMUTI ITA คุณธรรมและความโปร่งใส" [ref=e724] [cursor=pointer]:
+            - /url: https://rmuti.ac.th/one/category/ita/
+      - generic [ref=e726]:
+        - generic [ref=e728]:
+          - link "icon-05":
+            - /url: https://rmuti.ac.th/one/report
+            - img "icon-05"
+        - heading "รายงานการเปิดเผยข้อมูลสถาบันอุดมศึกษา" [level=6] [ref=e731]:
+          - link "รายงานการเปิดเผยข้อมูลสถาบันอุดมศึกษา" [ref=e732] [cursor=pointer]:
+            - /url: https://rmuti.ac.th/one/report
+      - generic [ref=e734]:
+        - generic [ref=e736]:
+          - link "icon-09":
+            - /url: https://greenuniversity.rmuti.ac.th/
+            - img "icon-09"
+        - heading "RMUTI Green University" [level=6] [ref=e739]:
+          - link "RMUTI Green University" [ref=e740] [cursor=pointer]:
+            - /url: https://greenuniversity.rmuti.ac.th/
+    - generic [ref=e742]:
+      - generic [ref=e746]:
+        - img "5-2-logo_rmuti_kaesad_flower-1__1_-removebg-preview"
+      - generic [ref=e748]:
+        - link "หน่วยงานภายใน " [ref=e755] [cursor=pointer]:
+          - /url: "#collapse-57be93c69b424e51fd5c"
+          - generic [ref=e756]: หน่วยงานภายใน
+          - generic [ref=e757]:
+            - generic [ref=e759]: 
+            - text: 
+        - link "งานพัฒนาวิชาการและส่งเสริมการศึกษา " [ref=e766] [cursor=pointer]:
+          - /url: "#collapse-57be93c69b424e52034b"
+          - generic [ref=e767]: งานพัฒนาวิชาการและส่งเสริมการศึกษา
+          - generic [ref=e768]:
+            - generic [ref=e770]: 
+            - text: 
+        - heading "สอบ-ถาม Admission" [level=6] [ref=e773]:
+          - link "สอบ-ถาม Admission" [ref=e774] [cursor=pointer]:
+            - /url: https://rmuti.ac.th/one/commer/#am001
+        - heading "แผนที่ มทร อีสาน" [level=6] [ref=e777]:
+          - link "แผนที่ มทร อีสาน" [ref=e778] [cursor=pointer]:
+            - /url: https://rmuti.ac.th/one/contact-3/
+        - heading "RMUTI 360 ํ" [level=6] [ref=e781]:
+          - link "RMUTI 360 ํ" [ref=e782] [cursor=pointer]:
+            - /url: https://openhouse.rmuti.ac.th/
+        - heading "แผนผังเว็บไซต์" [level=6] [ref=e785]:
+          - link "แผนผังเว็บไซต์" [ref=e786] [cursor=pointer]:
+            - /url: https://rmuti.ac.th/one/website-structure/
+      - generic [ref=e792]:
+        - link "ศูนย์กลางนครราชสีมา " [ref=e795] [cursor=pointer]:
+          - /url: "#collapse-57be93c69b424e5210dc"
+          - generic [ref=e796]: ศูนย์กลางนครราชสีมา
+          - generic [ref=e797]:
+            - generic [ref=e799]: 
+            - text: 
+        - link "วิทยาเขตขอนแก่น " [ref=e802] [cursor=pointer]:
+          - /url: "#collapse-726d55b69b424e5210dc"
+          - generic [ref=e803]: วิทยาเขตขอนแก่น
+          - generic [ref=e804]:
+            - generic [ref=e806]: 
+            - text: 
+        - link "วิทยาเขตสกลนคร " [ref=e809] [cursor=pointer]:
+          - /url: "#collapse-1011a6069b424e5210dc"
+          - generic [ref=e810]: วิทยาเขตสกลนคร
+          - generic [ref=e811]:
+            - generic [ref=e813]: 
+            - text: 
+        - link "วิทยาเขตสุรินทร์ " [ref=e816] [cursor=pointer]:
+          - /url: "#collapse-398f54b69b424e5210dc"
+          - generic [ref=e817]: วิทยาเขตสุรินทร์
+          - generic [ref=e818]:
+            - generic [ref=e820]: 
+            - text: 
+        - link "โครงการจัดตั้งวิทยาเขตร้อยเอ็ด ณ ทุ่งกุลาร้องไห้ " [ref=e823] [cursor=pointer]:
+          - /url: "#collapse-cc3339c69b424e5210dc"
+          - generic [ref=e824]: โครงการจัดตั้งวิทยาเขตร้อยเอ็ด ณ ทุ่งกุลาร้องไห้
+          - generic [ref=e825]:
+            - generic [ref=e827]: 
+            - text: 
+      - generic [ref=e829]:
+        - heading "9 มหาวิทยาลัยเทคโนโลยีราชมงคล" [level=6] [ref=e832]:
+          - link "9 มหาวิทยาลัยเทคโนโลยีราชมงคล" [ref=e833] [cursor=pointer]:
+            - /url: https://rmuti.ac.th/one/9-rmut/
+        - heading "สายตรงอธิการบดี มทร.อีสาน" [level=6] [ref=e836]:
+          - link "สายตรงอธิการบดี มทร.อีสาน" [ref=e837] [cursor=pointer]:
+            - /url: https://voc.rmuti.ac.th/?org=1
+        - heading "ร้องเรียนการทุจริต และประพฤติมิชอบ" [level=6] [ref=e840]:
+          - link "ร้องเรียนการทุจริต และประพฤติมิชอบ" [ref=e841] [cursor=pointer]:
+            - /url: https://forms.office.com/r/DZFcgfcqaa
+        - heading "หมายเลขโทรศัพท์ฉุกเฉิน" [level=6] [ref=e844]:
+          - link "หมายเลขโทรศัพท์ฉุกเฉิน" [ref=e845] [cursor=pointer]:
+            - /url: https://www.infoquest.co.th/wp-content/uploads/2019/12/20191227_News4_InfoNumber.png.webp
+        - heading "หมายเลขโทรศัพท์ภายใน" [level=6] [ref=e848]:
+          - link "หมายเลขโทรศัพท์ภายใน" [ref=e849] [cursor=pointer]:
+            - /url: https://voip-services.rmuti.ac.th/?page=ipphones&pcampus=krc
+    - generic [ref=e850]:
+      - img [ref=e852]
+      - generic [ref=e856]:
+        - paragraph [ref=e863]: ©2022 RMUTI.AC.TH. ALL RIGHTS RESERVED.
+        - list [ref=e869]:
+          - listitem [ref=e870]:
+            - link "Facebook" [ref=e871] [cursor=pointer]:
+              - /url: https://www.facebook.com/RMUTI.PR
+              - generic [ref=e872]: 
+          - listitem [ref=e873]:
+            - link "massenger Facebook" [ref=e874] [cursor=pointer]:
+              - /url: https://www.messenger.com/t/RMUTI.PR/
+              - img [ref=e875]
+          - listitem [ref=e880]:
+            - link "Facebook" [ref=e881] [cursor=pointer]:
+              - /url: https://lin.ee/EV573ME
+              - generic [ref=e882]: 
+          - listitem [ref=e883]:
+            - link "Gmail" [ref=e884] [cursor=pointer]:
+              - /url: mailto:info@rmuti.ac.th
+              - generic [ref=e885]: 
+          - listitem [ref=e886]:
+            - link "youtupe" [ref=e887] [cursor=pointer]:
+              - /url: https://www.youtube.com/channel/UCq7NVQJyohRIVLMnj7FaBYw
+              - generic [ref=e888]: 
+  - generic [ref=e889]:
+    - link "en EN" [ref=e890] [cursor=pointer]:
+      - /url: https://en.rmuti.ac.th/one/rmuti-one/
+      - img "en" [ref=e891]
+      - text: EN
+    - link "th TH" [ref=e892] [cursor=pointer]:
+      - /url: https://rmuti.ac.th/one/rmuti-one/
+      - img "th" [ref=e893]
+      - text: TH
+  - generic [ref=e897] [cursor=pointer]:
+    - img [ref=e899]
+    - img [ref=e903]
+  - generic [ref=e905]: desktop
+```

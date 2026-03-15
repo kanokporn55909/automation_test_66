@@ -1,0 +1,125 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e6]:
+  - generic [ref=e7]:
+    - heading "มหาวิทยาลัยเทคโนโลยีราชมงคลอีสานวิทยาเขตสุรินทร์" [level=4] [ref=e9] [cursor=pointer]
+    - generic [ref=e11]:
+      - link "นางสาวสุหรรษา ใจหนึ่ง" [ref=e12] [cursor=pointer]:
+        - /url: /edit_profile
+      - link "Logout" [ref=e13] [cursor=pointer]:
+        - /url: /
+  - banner [ref=e14]:
+    - navigation [ref=e15]:
+      - link:
+        - /url: /documents/mydoc
+      - generic [ref=e16]:
+        - list [ref=e17]:
+          - listitem [ref=e18]:
+            - link "สารบรรณ" [ref=e19] [cursor=pointer]:
+              - /url: /documents/mydoc
+          - listitem [ref=e20]:
+            - link "ระบบจัดเก็บ" [ref=e21] [cursor=pointer]:
+              - /url: /storages
+          - listitem [ref=e22]:
+            - link "แผนผังองค์กร" [ref=e23] [cursor=pointer]:
+              - /url: /organizations
+          - listitem [ref=e24]:
+            - link "รายงาน" [ref=e25] [cursor=pointer]:
+              - /url: /reports/usage_report
+          - listitem [ref=e26]:
+            - link "คู่มือการใช้งาน" [ref=e27] [cursor=pointer]:
+              - /url: /manuals
+        - list [ref=e28]:
+          - listitem [ref=e29]:
+            - link "แบบประเมิน" [ref=e30] [cursor=pointer]:
+              - /url: https://goo.gl/VCM8yu
+  - generic [ref=e32]:
+    - tablist [ref=e36]:
+      - listitem [ref=e37]:
+        - link "myDocเอกสารของฉัน" [ref=e38] [cursor=pointer]:
+          - /url: /documents/mydoc
+          - img "myDoc" [ref=e39]
+          - text: เอกสารของฉัน
+      - listitem [ref=e40]:
+        - link "Operatedเอกสารดำเนินการแล้ว" [active] [ref=e41] [cursor=pointer]:
+          - /url: /documents/operated
+          - img "Operated" [ref=e42]
+          - text: เอกสารดำเนินการแล้ว
+      - listitem [ref=e43]:
+        - link "Draftร่างหนังสือ" [ref=e44] [cursor=pointer]:
+          - /url: /documents/draft
+          - img "Draft" [ref=e45]
+          - text: ร่างหนังสือ
+      - listitem [ref=e46]:
+        - link "Orderทะเบียนคุมคำสั่ง" [ref=e47] [cursor=pointer]:
+          - /url: /documents/order
+          - img "Order" [ref=e48]
+          - text: ทะเบียนคุมคำสั่ง
+      - listitem [ref=e49]:
+        - link "Searchค้นหาทะเบียนหนังสือ" [ref=e50] [cursor=pointer]:
+          - /url: /documents/search
+          - img "Search" [ref=e51]
+          - text: ค้นหาทะเบียนหนังสือ
+      - listitem [ref=e52]:
+        - link "Cancelเอกสารยกเลิก" [ref=e53] [cursor=pointer]:
+          - /url: /documents/cancel
+          - img "Cancel" [ref=e54]
+          - text: เอกสารยกเลิก
+    - main [ref=e56]:
+      - generic [ref=e57]:
+        - generic [ref=e58]:
+          - heading "เอกสารดำเนินการแล้ว" [level=4] [ref=e60]
+          - link "ร่างเอกสาร" [ref=e62] [cursor=pointer]:
+            - /url: /templates
+        - generic [ref=e63]:
+          - generic [ref=e64]: ตำแหน่ง
+          - generic [ref=e66]:
+            - generic [ref=e67] [cursor=pointer]:
+              - radio "ทั้งหมด"
+              - text: ทั้งหมด
+            - generic [ref=e68] [cursor=pointer]:
+              - radio "เจ้าหน้าที่สารบรรณสาขาเทคโนโลยีคอมพิวเตอร์ ปฏิบัติราชการแทน เจ้าหน้าที่สารบรรณ คณะเกษตรศาสตร์และเทคโนโลยี"
+              - text: เจ้าหน้าที่สารบรรณสาขาเทคโนโลยีคอมพิวเตอร์ ปฏิบัติราชการแทน เจ้าหน้าที่สารบรรณ คณะเกษตรศาสตร์และเทคโนโลยี
+            - generic [ref=e69] [cursor=pointer]:
+              - radio "ผู้ปฏิบัติงานบริหาร" [checked]
+              - text: ผู้ปฏิบัติงานบริหาร
+        - generic [ref=e70]:
+          - generic [ref=e71]: สถานะ
+          - generic [ref=e74] [cursor=pointer]:
+            - radio "ทั้งหมด" [checked]
+            - text: ทั้งหมด
+        - generic [ref=e76]:
+          - generic [ref=e78]:
+            - generic [ref=e79]:
+              - group
+            - textbox "Search" [ref=e82]
+          - generic [ref=e83]:
+            - table [ref=e85]:
+              - rowgroup [ref=e94]:
+                - row "เลขที่หนังสือ เรื่อง  จาก  เรียน  ประเภท กำหนดแล้วเสร็จ สถานะ " [ref=e95] [cursor=pointer]:
+                  - columnheader "เลขที่หนังสือ" [ref=e96]: เลขที่หนังสือ
+                  - columnheader "เรื่อง " [ref=e97]:
+                    - text: เรื่อง
+                    - generic [ref=e98]: 
+                  - columnheader "จาก " [ref=e99]:
+                    - text: จาก
+                    - generic [ref=e100]: 
+                  - columnheader "เรียน " [ref=e101]:
+                    - text: เรียน
+                    - generic [ref=e102]: 
+                  - columnheader "ประเภท" [ref=e103]: ประเภท
+                  - columnheader "กำหนดแล้วเสร็จ" [ref=e104]: กำหนดแล้วเสร็จ
+                  - columnheader "สถานะ " [ref=e105]:
+                    - text: สถานะ
+                    - generic [ref=e106]: 
+            - table [ref=e108]:
+              - rowgroup [ref=e117]:
+                - row "Loading …" [ref=e118] [cursor=pointer]:
+                  - cell "Loading …" [ref=e119]:
+                    - generic [ref=e121]: Loading …
+          - generic [ref=e123]:
+            - paragraph [ref=e125]: แถวที่ 0 จาก 0 (ทั้งหมด 0 รายการ)
+            - generic [ref=e126]:
+              - list
+```

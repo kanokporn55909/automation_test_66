@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","8020","instagram@social","chromium","2026-01-26","passed","2026-01-26","","group.spec.js","",""
+"","9274","youtube@social","chromium","2026-01-26","passed","2026-01-26","","group.spec.js","",""
+"","10992","twitter@social","chromium","2026-01-26","passed","2026-01-26","","group.spec.js","",""
+"","8376","facebook@social","chromium","2026-01-26","passed","2026-01-26","","group.spec.js","",""
+"","1278","amazon","chromium","2026-01-26","passed","2026-01-26","ecommerce@shopping","group.spec.js","",""
+"","1931","ebay","chromium","2026-01-26","passed","2026-01-26","ecommerce@shopping","group.spec.js","",""
