@@ -42,4 +42,4 @@ test('test', async ({ page }) => {
   await page.getByRole('link', { name: 'รายงาน' }).click();
   await page.getByRole('link', { name: 'Docรายงานการใช้งานระบบ' }).click();
   await page.getByRole('link', { name: 'Logout' }).click();
-});
+}); // update
